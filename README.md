@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hi, I’m Theresa
 
-<!--
-**high0nc0cane/high0nc0cane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Cybersecurity & Digital Forensics student (ICT)**  
+🔐 Strong interest in **SOC operations, threat hunting, and incident response**  
+☁️ Hands-on experience with **AWS cloud architecture, SIEM monitoring, and log analysis**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Focus
+- **Security:** SQL Injection, SMB attacks, lateral movement, basic malware analysis  
+- **Cloud:** AWS EC2, ALB, S3, DynamoDB, CloudWatch, SNS  
+- **Monitoring & SIEM:** Splunk dashboards, alerts, and attack simulations  
+- **Systems:** Linux, Windows Server, Active Directory
+
+---
+
+## 📂 What You’ll Find Here
+- Documented **hands-on labs and simulations**
+- **Academic + real-world inspired projects**
+- Clear write-ups with **screenshots, diagrams, and findings**
+
+---
+
+## 🎯 Currently Working On
+- Cloud security monitoring & alerting
+- Threat detection and log correlation
+- Improving technical documentation and reporting
+
+---
+
+📫 **Connect with me on LinkedIn**  
+Always open to learning, collaboration, and security discussions.
